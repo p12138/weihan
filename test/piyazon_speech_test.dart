@@ -7,6 +7,7 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:uyghur_interpreter/conversation.dart';
 import 'package:uyghur_interpreter/default_speech.dart';
+import 'package:uyghur_interpreter/live_asr.dart';
 import 'package:uyghur_interpreter/piyazon_speech.dart';
 import 'package:uyghur_interpreter/xfyun_speech.dart' show SpeechException;
 
