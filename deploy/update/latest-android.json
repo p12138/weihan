@@ -3,10 +3,10 @@
   "platform": "android",
   "version": "0.5.0",
   "build": 1,
-  "notes": "融合 0.5.0 · 构建 #32",
+  "notes": "融合 0.5.0 · 构建 #33",
   "file": "weihan-selfuse-arm64.apk",
   "size": 17754835,
-  "sha256": "8511f6a91f46ed6a24233fda6e847af538c3b18569c748befb55403dab0cae75",
+  "sha256": "f763591a6ae073cd03152db11d15d82b036f48ba9db1d722cd295a60e76b93fb",
   "requiresResign": false,
-  "publishedAt": "2026-12-25T07:48:18Z"
+  "publishedAt": "2026-12-25T07:56:25Z"
 }
